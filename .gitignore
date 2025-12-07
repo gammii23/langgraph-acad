@@ -3,6 +3,7 @@ venv/
 env/
 ENV/
 .venv/
+lc-academy-env/
 
 # Python cache
 __pycache__/
@@ -25,8 +26,18 @@ build/
 # Environment variables
 .env
 .env.local
+**/.env
+
+# LangGraph API runtime files
+**/.langgraph_api/
+**/.langgraph/
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
 
